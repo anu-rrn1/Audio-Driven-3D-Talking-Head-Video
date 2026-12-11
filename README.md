@@ -8,7 +8,7 @@ The system is a FLAME-based pipeline.
 ## Method overview
 
 ```
- identity mesh ──► 02 registration to FLAME ──► rigged identity + mouth region + cavity/teeth
+ identity mesh ──► 02 registration to FLAME ──► rigged identity + mouth region + cavity/teeth/tongue
                                                         │
                     03 lip point cloud  P = B·V  ◄───────┤   (points ⇄ mesh by Laplacian editing)
                                                         │

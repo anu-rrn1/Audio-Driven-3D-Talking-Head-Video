@@ -18,8 +18,10 @@ identity:
 mouth:
   ring_hops: 4                  # lip region grown by this many edge hops
   refine: true                  # red-green refinement of the mouth region
-  cavity_depth: 0.6             # times the inner-lip width
-  teeth_depth: 0.12
+  # Oral cavity, teeth, gums and tongue; lengths in times the inner-lip width.
+  cavity_depth: 1.25            # back wall of the oral cavity behind the inner lip
+  teeth_depth: 0.06             # upper incisors' front surface behind the inner-lip midline
+  occlusal_offset: 0.04         # biting plane above the inner-lip centre
 
 lip_cloud:
   n_points: 512                 # points after farthest-point sampling
